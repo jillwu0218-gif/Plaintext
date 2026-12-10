@@ -1,7 +1,7 @@
 import requests
 from bs4 import BeautifulSoup
 
-# ================= 已幫你填入設定 =================
+# ================= 完整設定區 =================
 BOT_TOKEN = "8509411442:AAFPD_9FpYIQJ-qYbeUmMfcn4-zRgPP-vvY"
 CHAT_ID = "8918620221"
 
@@ -12,7 +12,7 @@ LOCATION_NAME = "新北板橋"
 
 # 降雨機率超過 60% 才通知帶傘
 RAIN_THRESHOLD = 60
-# =================================================
+# ==============================================
 
 DGPA_URL = "https://www.dgpa.gov.tw/typh/daily/nds.html"
 
