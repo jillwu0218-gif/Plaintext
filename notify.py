@@ -2,7 +2,7 @@ import requests
 from bs4 import BeautifulSoup
 
 # ================= 已幫你填入設定 =================
-BOT_TOKEN = "8509411442:AAFPD_9FpYIQJ-qYbeUmMfcn4-zRgPP-VVY"
+BOT_TOKEN = "8509411442:AAFPD_9FpYIQJ-qYbeUmMfcn4-zRgPP-vvY"
 CHAT_ID = "8918620221"
 
 # 預設地點：新北板橋（想改其他縣市可以再告訴我）
